@@ -21,7 +21,7 @@ halo==0.0.31
 httpcore==1.0.9
 httplib2==0.31.0
 httpx==0.28.1
-idna==3.11
+idna==3.15
 isort==7.0.0
 log-symbols==0.0.14
 markdown-it-py==4.0.0
